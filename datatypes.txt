@@ -1,0 +1,111 @@
+                   Data Types in JavaScript
+
+It determines what operations can be performed on the value and how it's stored
+
+Data types categorized into two categories:
+                                        Primitive Datatype
+                                        Non-Primitive Datatype
+
+Primitive Datatype:
+                       It is basic datatype that represent a single value.  We cannot modify the value once it’s created and directly stored in the memory stack.
+
+Types of  Primitive Data types:
+                               String, Number, Boolean, Undefined, Null, Symbol, Bigint.
+
+String:
+              The string datatype is used to represent textual data. It is set of characters between single quotes,double quotes or backticks
+
+Example:
+            Let a=”Welcome to String”;
+
+Number:
+               Number datatype represents numerical values, which can be integers,decimals or floating point numbers
+
+Example:
+
+              Let Num1= 10;
+              Let Num2= 2.7;
+
+Boolean:
+             Boolean represends a logical entity that can have only two valus true or false. It is often used for conditional testing and typically the result of a comparison operation
+
+Example:
+              Let x= True;
+              Let y= False;
+
+Undefined:
+             When a variable is declared but not assigned a value, it’s value is undefined.
+
+Example:
+               Let x;
+               Console.log(x); 
+
+     The output is Undefined
+
+Null:
+              Null datatype represents the intentional absence of any object value.null is a keyword, it indicates thar the variable refer to nothing.
+
+Example:
+            Let x=null;
+            console.log(x);
+
+  The output is null
+
+
+Symbol:
+             Symbol datatype represents an unique and primitive value, it  used store an anonymous and unique value.
+            
+Example:
+            Const sym1= symbol();
+            Const sym2= symbol(“Hello”);
+            Const sym3= symbol(“Hello”);
+
+
+
+BigInt:
+         
+BigInt datatype represents a numeric value larger than the range of a Numer datatype.
+
+Example:
+             Let bignum= 90071652404991;
+
+Non Primitive Datatype:
+                       Non primitive datatypes are complex data types thar represent a collection of values.
+
+Types of Non Primitive Datatype:
+                                                    
+                                              Object
+                                               Array
+                                               Date
+
+Object:
+           An Object is a variable that can hold many variables, it is a collections of key-value pairs, where each key has a value. 
+          Object can describe anything like houses,cars,people,animals, or any other subjects.
+
+Example:
+
+
+
+
+
+
+
+Array:
+      Array datatype is used to store ordered collections of data in a single variable.
+It contain any data type,and the elements are indexed by number starting from 0.
+          
+Example:
+
+                Let Fruits= [“apple”, 14, ”orange”, null];
+
+Fruits[0] would return apple.
+
+Date:
+           Date datatype used to represent dates and times, and can be created using the data constructor.
+
+
+Example:
+           Let today= new Date();
+           console.log(today.tolocalstring());
+           console.log(today.toDatestring());
+
